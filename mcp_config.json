@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ats-jobs": {
+      "url": "https://mcp.apify.com?tools=andocaps/ats-job-postings"
+    }
+  }
+}
